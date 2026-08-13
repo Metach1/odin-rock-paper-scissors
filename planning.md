@@ -6,3 +6,8 @@
     (0.66, 0.99] is PAPER
 
 # FUNCTION getHumanChoice()
+    Make a prompt ("rock", "paper", "scissors")
+    Return the answer
+
+# Make a global variables for scoring
+# FUNCTION playRound(humanChoice, computerChoice)
