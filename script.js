@@ -1,4 +1,3 @@
-// GLOBAL VARIABLES
 let humanScore = 0;
 let computerScore = 0;
 
@@ -68,7 +67,23 @@ function playRound(){
     }
 }
 
-playRound();
+
+function playGame(){
+
+
+    playRound();
+    playRound();
+    playRound();
+    playRound();
+    playRound();
+
+    if(humanScore > computerScore)
+        console.log("You win!");
+    else
+        console.log("You lose!");
+}
+
+playGame();
 
 
 

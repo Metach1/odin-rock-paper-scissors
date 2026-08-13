@@ -10,4 +10,3 @@
     Return the answer
 
 # Make a global variables for scoring
-# FUNCTION playRound(humanChoice, computerChoice)
